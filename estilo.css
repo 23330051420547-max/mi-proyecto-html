@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fdf8f3;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(90deg, #7b4b2a, #a86f45);
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2.4em;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 18px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.activo {
+    background-color: #ffcc7a;
+    color: #7b4b2a;
+    text-decoration: none;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section, article, aside {
+    margin-bottom: 30px;
+}
+
+section h2, article h3, aside h4, main h2 {
+    color: #7b4b2a;
+    border-bottom: 2px solid #e2c4a6;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+p {
+    text-align: justify;
+    margin-top: 10px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+article img {
+    float: left;
+    width: 200px;
+    margin-right: 15px;
+}
+
+aside {
+    background-color: #fff6ec;
+    border-left: 5px solid #c89f72;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+blockquote {
+    font-style: italic;
+    color: #444;
+    margin-top: 10px;
+}
+
+.formulario-libro {
+    max-width: 650px;
+    margin: 25px auto;
+    background-color: #fff6ec;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.formulario-libro label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #7b4b2a;
+}
+
+.formulario-libro input[type="text"],
+.formulario-libro input[type="email"],
+.formulario-libro select,
+.formulario-libro textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #c89f72;
+    border-radius: 5px;
+    font-size: 1em;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    transition: border-color 0.3s;
+}
+
+.formulario-libro input:focus,
+.formulario-libro textarea:focus,
+.formulario-libro select:focus {
+    border-color: #7b4b2a;
+    outline: none;
+}
+
+.formulario-libro p {
+    margin-top: 18px;
+    font-weight: bold;
+    color: #7b4b2a;
+}
+
+.formulario-libro input[type="radio"],
+.formulario-libro input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.formulario-libro button {
+    background-color: #7b4b2a;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.formulario-libro button:hover {
+    background-color: #a86f45;
+    transform: scale(1.02);
+}
+
+footer {
+    background-color: #7b4b2a;
+    color: white;
+    text-align: center;
+    padding: 14px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+    box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    article img {
+        float: none;
+        display: block;
+        margin: 10px auto;
+    }
+
+    main {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .formulario-libro {
+        padding: 15px;
+    }
+}
